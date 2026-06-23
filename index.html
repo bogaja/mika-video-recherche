@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Werbevideo-Produzenten für MIKA · Recherche & Empfehlung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F0EEE9; --offwhite:#F5F3EF; --paper:#FBFAF7;
+    --gold:#C9A96E; --gold-deep:#8B6914; --ink:#1C1917; --ink-soft:#4A453F;
+    --wine:#9B2C2C; --line:#E0DBD1; --line-soft:#EAE6DD;
+    --shadow:0 1px 0 rgba(28,25,23,.04);
+    --serif:'Cormorant Garamond',Georgia,serif;
+    --sans:'DM Sans',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;font-size:16px}
+  a{color:var(--gold-deep);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+  a:hover{border-color:var(--gold-deep)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:.2px;margin:0}
+  .eyebrow{font-family:var(--sans);font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);font-weight:600}
+
+  /* HERO */
+  header.hero{padding:74px 0 48px;border-bottom:1px solid var(--line)}
+  header.hero h1{font-size:clamp(40px,6.4vw,82px);line-height:1.02;margin:18px 0 0;max-width:16ch}
+  header.hero .lede{font-family:var(--serif);font-size:clamp(20px,2.4vw,27px);font-style:italic;color:var(--ink-soft);margin:22px 0 0;max-width:44ch}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:13px;color:var(--ink-soft)}
+  .meta-row b{color:var(--ink);font-weight:600}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(28px,3.6vw,42px);line-height:1.08}
+  section .sec-intro{max-width:62ch;color:var(--ink-soft);margin-top:14px;font-size:16.5px}
+
+  /* TL;DR */
+  .tldr{background:var(--ink);color:var(--cream)}
+  .tldr .eyebrow{color:var(--gold)}
+  .tldr h2{color:var(--paper);font-size:clamp(26px,3.2vw,38px)}
+  .tldr p{color:#D9D3C8;max-width:70ch;margin-top:16px;font-size:17px}
+  .tldr strong{color:#fff;font-weight:600}
+  .tldr .gold{color:var(--gold)}
+
+  /* TWO LAYER */
+  .layers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+  .layer{background:var(--paper);border:1px solid var(--line);padding:30px 28px;position:relative}
+  .layer .tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--gold-deep)}
+  .layer h3{font-size:26px;margin-top:8px}
+  .layer p{color:var(--ink-soft);font-size:15px;margin:12px 0 0}
+  .layer ul{margin:14px 0 0;padding-left:18px;color:var(--ink-soft);font-size:14.5px}
+  .layer ul li{margin:5px 0}
+  .arrow{display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;color:var(--gold-deep);font-size:18px;margin:18px 0 -8px}
+
+  /* TOP PICKS */
+  .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+  .pick{background:var(--paper);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column}
+  .pick .rank{font-family:var(--serif);font-size:13px;color:var(--gold-deep);letter-spacing:.1em}
+  .pick h3{font-size:25px;margin-top:6px;line-height:1.1}
+  .pick .route{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;font-weight:600}
+  .pick .why{font-size:14.5px;color:var(--ink-soft);margin-top:14px;flex:1}
+  .pick .price{font-family:var(--serif);font-size:21px;color:var(--ink);margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft)}
+  .pick .price small{font-family:var(--sans);font-size:12px;color:var(--ink-soft);display:block;margin-top:2px;font-weight:400}
+  .pick a.go{margin-top:14px;font-size:13px;font-weight:600;letter-spacing:.04em}
+
+  /* BUDGET */
+  .budgets{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+  .budget{border:1px solid var(--line);background:var(--paper);padding:0;display:flex;flex-direction:column;overflow:hidden}
+  .budget .head{padding:24px 26px 20px;border-bottom:1px solid var(--line)}
+  .budget.feat .head{background:var(--ink)}
+  .budget.feat .head *{color:var(--paper)!important}
+  .budget .head .lvl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);font-weight:600}
+  .budget .head .amt{font-family:var(--serif);font-size:34px;margin-top:6px;line-height:1}
+  .budget .body{padding:22px 26px 26px;font-size:14.5px;color:var(--ink-soft);flex:1}
+  .budget .body .approach{margin:0 0 16px}
+  .budget .body .who{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:600;margin:0 0 8px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+  .chip{font-size:12px;background:var(--offwhite);border:1px solid var(--line);padding:4px 10px;color:var(--ink)}
+  .budget .out{font-size:13.5px;border-top:1px dashed var(--line);padding-top:14px;color:var(--ink)}
+
+  /* DIRECTORY */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}
+  .filters button{font-family:var(--sans);font-size:13px;font-weight:500;background:transparent;border:1px solid var(--line);color:var(--ink-soft);padding:9px 16px;cursor:pointer;transition:all .15s;letter-spacing:.02em}
+  .filters button:hover{border-color:var(--gold);color:var(--ink)}
+  .filters button.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);padding:22px 22px 20px;display:flex;flex-direction:column}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .card h3{font-size:21px;line-height:1.12}
+  .card .loc{font-size:12px;color:var(--ink-soft);margin-top:5px}
+  .card .desc{font-size:13.5px;color:var(--ink-soft);margin:13px 0 0;flex:1}
+  .card .price{font-family:var(--serif);font-size:18px;margin-top:15px;padding-top:13px;border-top:1px solid var(--line-soft);color:var(--ink)}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+  .b{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;padding:3px 8px;border:1px solid var(--line)}
+  .b.live{background:#F2EFE7;color:#6b5a2e;border-color:#E3D9BE}
+  .b.ai{background:#F1EEF2;color:#5a3d63;border-color:#E0D2E5}
+  .b.platform{background:#EDF1EF;color:#3d5a4f;border-color:#D2E1DA}
+  .b.hybrid{background:#F2EEEA;color:#6b4a35;border-color:#E3D5C7}
+  .b.tool{background:#EEF0F2;color:#3d4a5a;border-color:#D2DAE1}
+  .b.fit-high{background:var(--wine);color:#fff;border-color:var(--wine)}
+  .b.fit-medium{background:transparent;color:var(--wine);border-color:var(--wine)}
+  .b.fit-low{background:transparent;color:var(--ink-soft);border-color:var(--line)}
+  .b.verified{background:var(--gold);color:#3a2c08;border-color:var(--gold)}
+  .b.gated{background:transparent;color:var(--gold-deep);border-color:var(--gold)}
+  .card a.go{margin-top:14px;font-size:12.5px;font-weight:600;letter-spacing:.04em}
+  .count{font-size:13px;color:var(--ink-soft);margin-bottom:8px}
+
+  /* TIPS */
+  .tips{columns:2;column-gap:40px}
+  .tips .tip{break-inside:avoid;margin:0 0 22px;padding-left:34px;position:relative}
+  .tips .tip .n{position:absolute;left:0;top:-2px;font-family:var(--serif);font-size:24px;color:var(--gold);line-height:1}
+  .tips .tip b{font-weight:600}
+  .tips .tip p{margin:4px 0 0;font-size:14.5px;color:var(--ink-soft)}
+
+  /* ROUTE GUIDANCE */
+  .guide{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+  .guide .g{padding:28px 26px;border:1px solid var(--line)}
+  .guide .g.win{background:var(--paper)}
+  .guide .g h3{font-size:24px}
+  .guide .g .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+  .guide .g.win .lbl{color:var(--wine)}
+  .guide .g.alt .lbl{color:var(--gold-deep)}
+  .guide .g p{color:var(--ink-soft);font-size:14.5px;margin-top:8px}
+
+  /* METHOD */
+  .method{background:var(--offwhite)}
+  .method .note{font-size:14px;color:var(--ink-soft);max-width:74ch}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;font-size:12.5px;color:var(--ink-soft)}
+  .legend span{display:inline-flex;align-items:center;gap:7px}
+
+  footer{padding:48px 0 70px;text-align:center;color:var(--ink-soft);font-size:13px}
+  footer .sig{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink)}
+
+  /* PLAN STEPS */
+  .steps{margin-top:38px;border-top:1px solid var(--line)}
+  .step{display:grid;grid-template-columns:90px 1fr;gap:0;border-bottom:1px solid var(--line);padding:26px 0}
+  .step .num{font-family:var(--serif);font-size:46px;color:var(--gold);line-height:1}
+  .step .body h3{font-size:24px}
+  .step .body p{color:var(--ink-soft);font-size:15px;margin:8px 0 0;max-width:70ch}
+  .step .body .hint{font-size:13.5px;color:var(--ink);background:var(--offwhite);border-left:2px solid var(--gold);padding:10px 14px;margin-top:12px}
+  .step .body .hint b{font-weight:600}
+
+  /* CHECKLIST */
+  .checklist{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:30px}
+  .check{display:flex;gap:13px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+  .check .mark{flex:0 0 auto;width:20px;height:20px;border:1.5px solid var(--gold-deep);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--gold-deep);margin-top:1px}
+  .check .q b{font-weight:600;display:block;font-size:14.5px}
+  .check .q span{font-size:13px;color:var(--ink-soft)}
+
+  /* SAVINGS TABLE */
+  .save{margin-top:28px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+  .save .row{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.5fr;border-bottom:1px solid var(--line-soft)}
+  .save .row:last-child{border-bottom:0}
+  .save .row.h{background:var(--ink)}
+  .save .row.h div{color:var(--paper);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  .save .row div{padding:15px 18px;font-size:14px;color:var(--ink-soft)}
+  .save .row .lvl{font-family:var(--serif);font-size:19px;color:var(--ink)}
+  .save .row .big{font-family:var(--serif);font-size:19px;color:var(--gold-deep)}
+
+  @media(max-width:900px){
+    .layers,.picks,.budgets,.grid,.guide,.checklist{grid-template-columns:1fr 1fr}
+    .tips{columns:1}
+  }
+  @media(max-width:620px){
+    .wrap{padding:0 18px}
+    .layers,.picks,.budgets,.grid,.guide,.checklist{grid-template-columns:1fr}
+    header.hero{padding:48px 0 36px}
+    .step{grid-template-columns:60px 1fr}
+    .step .num{font-size:34px}
+    .save .row,.save .row.h{grid-template-columns:1fr 1fr}
+    .save .row .out-cell{grid-column:1/3}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Bogaja · Kundin MIKA Luise Weber · Creative Sourcing</div>
+    <h1>Wer dreht MIKAs Meta-Werbevideos?</h1>
+    <p class="lede">Recherche &amp; Empfehlung: Live-Action-Filmer und KI-Produzenten für 30–60-Sekunden-Ads — von günstig bis Premium, DACH und international.</p>
+    <div class="meta-row">
+      <span><b>Brand:</b> Modest Fashion · Quiet Luxury (MIKA · MIJAM Swim)</span>
+      <span><b>Ziel:</b> Conversion-Videos für Facebook/Instagram</span>
+      <span><b>Stand:</b> 23.06.2026</span>
+      <span><b>Basis:</b> 70 Anbieter recherchiert · Top-Preise gegengecheckt</span>
+    </div>
+  </div>
+</header>
+
+<!-- TL;DR -->
+<section class="tldr">
+  <div class="wrap">
+    <div class="eyebrow">Die kurze Antwort</div>
+    <h2>Nicht ein Anbieter — zwei Schichten.</h2>
+    <p>Für eine deutsche Quiet-Luxury-Modest-Brand gewinnt eine <strong>Zwei-Schichten-Strategie</strong>: <span class="gold">Schicht 1</span> = billige KI &amp; UGC, um 15–30 Hook-Varianten zu testen, was scrollt. <span class="gold">Schicht 2</span> = echtes Live-Action mit deutschsprachiger Frau am Körper für das Hero-Creative — denn Stofffall, Schnitt-Tiefe und Bedeckung <strong>sind</strong> das Produkt, und genau das rendert KI am schlechtesten.</p>
+    <p style="margin-top:14px"><strong>Bester Start:</strong> <span class="gold">Speekly</span> (transparente 99–139&nbsp;€/Video, deutsch, schnell) fürs günstige Volumen-Testing &nbsp;+&nbsp; <span class="gold">UGCMarkt</span> oder <span class="gold">Collabstr</span> (Modest-Fashion-Filter!) für das gemanagte Hero-Creative. Für MIJAM-Bademode: ein On-Location-Dreh auf Mallorca. Reines KI-Avatar (Arcads, Creatify) <strong>nur</strong> fürs Hook-Testing, nie als Hero-Ad mit echtem Produkt am KI-Körper.</p>
+  </div>
+</section>
+
+<!-- TWO LAYER -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Das Modell</div>
+    <h2>Test-Schicht &amp; Hero-Schicht</h2>
+    <p class="sec-intro">Die Logik hinter jeder Anbieter-Wahl unten. Billig testen, was funktioniert — dann nur die Gewinner teuer und schön produzieren.</p>
+    <div class="layers">
+      <div class="layer">
+        <div class="tag">Schicht 1 · Test</div>
+        <h3>Hooks billig &amp; in Masse</h3>
+        <p>10–30 Varianten von Hook, Winkel, Skript erzeugen. Hier zählt Tempo &amp; Preis, nicht Stoff-Realismus. KI-Avatare oder günstige UGC-Clips reichen, um Metas Algorithmus den Gewinner finden zu lassen.</p>
+        <ul>
+          <li>KI-Tools: Creatify, Arcads, HeyGen (mehrsprachig)</li>
+          <li>Günstige UGC: Speekly, Collabstr, Fiverr</li>
+          <li>Lookbook-Fotos zu Bewegtbild: Pollo AI</li>
+        </ul>
+      </div>
+      <div class="layer">
+        <div class="tag">Schicht 2 · Hero</div>
+        <h3>Gewinner echt &amp; editorial</h3>
+        <p>Validierte Hooks als echtes Live-Action nachdrehen — deutschsprachig, am realen Körper, im ruhigen, warmen MIKA-Look. Hier rechtfertigt sich Budget: Schnitt, Fall, Bedeckung, Founder-Handwerk.</p>
+        <ul>
+          <li>DACH gemanagt: UGCMarkt, GRAND VISIONS, Armonica</li>
+          <li>Modest-Nische: Collabstr (eigener Filter)</li>
+          <li>MIJAM Swim: On-Location-Crew Mallorca</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP PICKS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Empfehlung</div>
+    <h2>Die 7 stärksten Picks</h2>
+    <p class="sec-intro">Quer über alle Preisklassen, ausgewählt auf MIKAs Fit (Modest/Premium-Fashion, Deutsch, Conversion). Preise als verifiziert / geschätzt markiert.</p>
+    <div class="picks" id="picks"></div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Drei Wege</div>
+    <h2>Was du für welches Budget bekommst</h2>
+    <div class="budgets">
+      <div class="budget">
+        <div class="head"><div class="lvl">Lean</div><div class="amt">&lt; 300 €</div></div>
+        <div class="body">
+          <p class="approach">Reiner Test-Modus: erst herausfinden, welche Hooks scrollen, bevor Geld in Hero-Produktion fließt. Eine Welle billiger KI-Hooks + 1–2 echte On-Body-UGC-Videos zur Stoff-Kontrolle. Eng auf Quiet-Luxury briefen, jedes Reel vorab prüfen.</p>
+          <p class="who">Anbieter-Mix</p>
+          <div class="chips"><span class="chip">Creatify</span><span class="chip">Speekly</span><span class="chip">Collabstr</span><span class="chip">Fiverr (adzoraagency)</span></div>
+          <p class="out"><b>Ergebnis:</b> ~10–20 KI-Hook-Varianten + 1–2 echte deutsche On-Body-UGC-Videos. Validierte Hooks + erste nutzbare Live-Assets für unter 300&nbsp;€.</p>
+        </div>
+      </div>
+      <div class="budget feat">
+        <div class="head"><div class="lvl">Mid</div><div class="amt">300–1.500 €</div></div>
+        <div class="body">
+          <p class="approach">Gewinner mit echtem, deutschsprachigem On-Body-Material skalieren + Modest-Fashion-Creator dazunehmen. Speekly-Batch in mehreren Längen (15/30/60s), 2–3 Collabstr-Modest-Creator, KI-Schicht für laufende Hook-Refreshes. Optional ein Premium-Fiverr-Pro (Josh Campbell) für einen polierten 60s-Spot.</p>
+          <p class="who">Anbieter-Mix</p>
+          <div class="chips"><span class="chip">Speekly</span><span class="chip">Collabstr</span><span class="chip">UGCMarkt (Sourcing)</span><span class="chip">Creatify</span><span class="chip">Josh Campbell</span></div>
+          <p class="out"><b>Ergebnis:</b> ~5–8 fertige Live-Action-Ads (Speekly + Collabstr) + laufende KI-Varianten. Echter Test-Batch, deutsch, modest-fit, Meta-ready — unter 1.500&nbsp;€.</p>
+        </div>
+      </div>
+      <div class="budget">
+        <div class="head"><div class="lvl">Premium</div><div class="amt">&gt; 1.500 €</div></div>
+        <div class="body">
+          <p class="approach">Gemanagtes, art-directed Hero-Creative im Quiet-Luxury-Look — dann Gewinner systematisch auf Meta skalieren. Deutsche Agentur für Done-for-you-Conversion-UGC + Produktionshaus für cinematischen Brand-Film; On-Location-Mallorca-Dreh für MIJAM. Bei höherem Spend: europäische KI-Factory für lokalisierte Varianten.</p>
+          <p class="who">Anbieter-Mix</p>
+          <div class="chips"><span class="chip">UGCMarkt (Full)</span><span class="chip">GRAND VISIONS</span><span class="chip">Armonica</span><span class="chip">Content Creator Team</span><span class="chip">Admiral Media</span></div>
+          <p class="out"><b>Ergebnis:</b> Hero-Brand-Film + Batch deutscher UGC-Ads (12 Mon. Rechte) + eigener MIJAM-Swim-Dreh (Foto + Video). Ab 10.000&nbsp;€ KI-Batch von Admiral für Multi-Markt. Meist Angebot auf Anfrage — früh anfragen.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIRECTORY -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Voller Katalog</div>
+    <h2>Anbieter-Verzeichnis</h2>
+    <p class="sec-intro">Gefiltert nach Typ. <b>Fit</b> = Eignung für Modest/Premium-Fashion. Klick öffnet die Anbieter-Seite.</p>
+    <div class="filters" id="filters"></div>
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ROUTE GUIDANCE -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Entscheidungshilfe</div>
+    <h2>Live-Action oder KI?</h2>
+    <div class="guide">
+      <div class="g win">
+        <div class="lbl">Standard fürs Hero</div>
+        <h3>Live-Action gewinnt</h3>
+        <p>Die Verkaufsargumente von Modest-Premium-Fashion — Stofffall, Schnitt-Tiefe, echte Bedeckung &amp; Länge, wie ein Stück am realen Körper sitzt und sich bewegt, Quiet-Luxury-Authentizität — sind genau das, was KI-Avatare und KI-Stoffe am schlechtesten rendern. Für jedes Creative, das die Marke trägt und Kauf auslöst: deutsch, am Körper, echt.</p>
+      </div>
+      <div class="g alt">
+        <div class="lbl">Smart fürs Testen</div>
+        <h3>KI ist okay — und clever</h3>
+        <p>Für die Test-Schicht ideal: 10–30 Hook-/Winkel-Varianten schnell erzeugen, mehrsprachig skalieren, faceless/Text-geführte Konzepte ohne Nahaufnahme am Körper. <b>Bester Trick:</b> MIKAs eigene Editorial-Fotos per Bild-zu-Video (Pollo/Topview) animieren — echter Stoff bleibt im Bild, trotzdem billig &amp; schnell. Nie ein KI-Avatar im echten Produkt als Hero-Ad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Handwerk</div>
+    <h2>8 Regeln für 30–60s Fashion-Ads auf Meta</h2>
+    <div class="tips" id="tips"></div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Der Fahrplan</div>
+    <h2>Von hier zum fertigen Video</h2>
+    <p class="sec-intro">Konkret, in der richtigen Reihenfolge: Angebote einholen, Budget festlegen, Rücklage bilden, drehen, schalten. Kein Geld ausgeben, bevor klar ist, was es kostet.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div class="body">
+        <h3>Richtung wählen</h3>
+        <p>Zuerst die günstige Test-Schicht, das Hero-Creative später. Du musst nicht sofort teuer produzieren. Entscheide: schnell starten mit Festpreis-Anbietern (kein Angebot nötig) — oder direkt ein Premium-Hero planen.</p>
+        <div class="hint"><b>Sofort möglich ohne Angebot:</b> Speekly (99–139&nbsp;€, Festpreis) und Collabstr (Modest-Filter, Preis pro Creator sichtbar). Damit kann der erste Test heute starten.</div>
+      </div></div>
+      <div class="step"><div class="num">2</div><div class="body">
+        <h3>Kostenvoranschläge einholen</h3>
+        <p>Bei den Agentur-Anbietern, die nur auf Anfrage Preise nennen. Immer <b>3 Angebote</b> einholen und mit der Checkliste unten vergleichbar machen — sonst vergleichst du Äpfel mit Birnen.</p>
+        <div class="hint"><b>Anfragen bei:</b> UGCMarkt · GRAND VISIONS · Armonica Film · Content Creator Team (MIJAM/Mallorca) · Malt (deutschsprachige Freelancer). Frage gezielt nach dem günstigsten Tarif (z.B. UGCMarkt „Creator-Sourcing only“).</div>
+      </div></div>
+      <div class="step"><div class="num">3</div><div class="body">
+        <h3>Budget festlegen</h3>
+        <p>Nimm das passende der drei Szenarien als Zielzahl. Empfehlung: mit <b>Lean</b> starten, echte Meta-Daten sammeln, dann das Gewinner-Konzept in <b>Mid</b> oder <b>Premium</b> nachdrehen. So fließt Geld erst in Bewährtes.</p>
+      </div></div>
+      <div class="step"><div class="num">4</div><div class="body">
+        <h3>Rücklage bilden</h3>
+        <p>Zielbetrag durch die Monate teilen, bis du bei einem realistischen Spar-Plan landest. Erst sparen, dann beauftragen — keine Schulden fürs Creative.</p>
+        <div class="save">
+          <div class="row h"><div>Stufe</div><div>Zielbetrag</div><div>Beispiel-Sparplan</div><div>Was du dafür bekommst</div></div>
+          <div class="row"><div class="lvl">Lean</div><div class="big">~300 €</div><div>3 × 100 €/Monat</div><div class="out-cell">Erste KI-Hooks + 1–2 echte deutsche UGC-Videos zum Testen</div></div>
+          <div class="row"><div class="lvl">Mid</div><div class="big">~1.500 €</div><div>6 × 250 €/Monat</div><div class="out-cell">5–8 fertige Live-Action-Ads + laufende KI-Varianten, Meta-ready</div></div>
+          <div class="row"><div class="lvl">Premium</div><div class="big">ab 1.500 €</div><div>flexibel n. Angebot</div><div class="out-cell">Gemanagter Hero-Brand-Film + Batch + MIJAM-Dreh (Foto&nbsp;+&nbsp;Video)</div></div>
+        </div>
+      </div></div>
+      <div class="step"><div class="num">5</div><div class="body">
+        <h3>Produzieren &amp; schalten</h3>
+        <p>Beauftragen, Material erhalten, auf Meta testen (mehrere Hooks gegen dasselbe Konzept). Gewinner skalieren, Verlierer abschalten. Alle 1–2 Wochen frische Hooks nachschieben — Fashion-Ads ermüden schnell.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Vor der Beauftragung</div>
+    <h2>Kostenvoranschlag-Checkliste</h2>
+    <p class="sec-intro">Diese Punkte bei <b>jedem</b> Anbieter abfragen — nur so werden Angebote vergleichbar. Versteckte Kosten liegen fast immer bei Nutzungsrechten und Revisionen.</p>
+    <div class="checklist">
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Preis pro Video + Staffel</b><span>Was kostet 15s / 30s / 60s einzeln, was im Paket?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Nutzungsrechte für Paid Ads</b><span>Inklusive? Dauer — 3 Monate, 12 Monate oder unbefristet? (häufigste versteckte Kosten)</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Anzahl Hooks/Varianten</b><span>Wie viele Anfänge/Versionen pro Video für A/B-Tests inklusive?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Revisionen inklusive</b><span>Wie viele Korrekturschleifen, was kostet eine zusätzliche?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Lieferformate</b><span>9:16, 4:5 und 1:1 dabei? (Meta braucht alle drei)</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Deutsche Untertitel</b><span>Eingebrannt und inklusive? (80%+ schauen ohne Ton)</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Sprache &amp; Creator</b><span>Deutschsprachige Creatorin? Model/Casting inklusive oder extra?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Lieferzeit</b><span>Wie viele Tage/Wochen bis zum fertigen Video?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Rohmaterial &amp; B-Roll</b><span>Bekommst du die Rohclips für spätere eigene Schnitte?</span></div></div>
+      <div class="check"><div class="mark">✓</div><div class="q"><b>Produkt-Versand</b><span>Muss Ware hingeschickt werden? Rückversand inklusive?</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method">
+  <div class="wrap">
+    <div class="eyebrow">Methodik &amp; Vertrauen</div>
+    <h2>Wie diese Liste entstand</h2>
+    <p class="note">24 parallele Recherche-Agenten haben 70 Anbieter über acht Kanäle gesammelt (DACH-Live, international, KI-Agenturen, Fiverr/Budget, UGC-Marktplätze, DIY-KI-Tools, Freelancer-Plattformen, Modest-Fashion-Spezialisten). Die Top-Kandidaten wurden live auf ihrer Seite gegengecheckt. <b>Preis-Transparenz:</b> Speekly, Creatify, Influee, Insense, Admiral Media, HeyGen, JoinBrands publizieren feste Preise. Arcads &amp; Billo verstecken Preise hinter Login (Werte aus mehreren Drittquellen). Agenturen (UGCMarkt, GRAND VISIONS, Armonica, Content Creator Team, Malt) liefern nur auf Anfrage — dort früh ein Angebot einholen.</p>
+    <div class="legend">
+      <span><span class="b verified">Verifiziert</span> Preis live auf der Seite bestätigt</span>
+      <span><span class="b gated">Login-gated</span> Preis aus Drittquellen, vor Kauf prüfen</span>
+      <span><span class="b fit-high">Fit hoch</span> Modest/Premium-Fashion-tauglich</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="sig">Erstellt für Mika Luise Weber</p>
+    <p style="margin-top:8px">Bogaja · Creative Sourcing · 23. Juni 2026 — Preise &amp; Verfügbarkeit vor Beauftragung verifizieren.</p>
+  </div>
+</footer>
+
+<script>
+const PICKS = [
+  {r:"Pick 01 · Anker günstig", n:"Speekly", route:"Marktplatz · DE UGC", why:"Größter deutschsprachiger UGC-Marktplatz mit transparenten Festpreisen, deutschen Creatorn, 7-Tage-Turnaround, volle Rechte. Ideal, um viele Creator/Hooks an echten MIKA-Teilen billig zu testen — eng auf Quiet-Luxury briefen.", price:"99 / 119 / 139 €", sub:"15s / 30s / 60s · netto · verifiziert", url:"https://speekly.de/"},
+  {r:"Pick 02 · Hero DACH", n:"UGCMarkt", route:"Agentur · München", why:"Stärkster gemanagter DACH-Fit fürs Hero: 350+ geprüfte deutschsprachige Creator, nachgewiesene Fashion-Arbeit, gebaut für Meta/TikTok-Conversion. Full-Service oder günstigerer Sourcing-Tarif, 12 Mon. Rechte, kein Retainer-Zwang.", price:"Angebot", sub:"3 Stufen · Sourcing-Tarif am günstigsten", url:"https://ugcmarkt.de/en"},
+  {r:"Pick 03 · Modest-Nische", n:"Collabstr", route:"Marktplatz · global", why:"Einziger Anbieter mit eigener Modest-Fashion-Sparte (80.000+ Creator indexiert), transparente Pro-Video-Preise, keine Verträge. Ein Modest-Creator pro Video für authentisches On-Body-Try-on — exakter Nischen-Match.", price:"~45–460 €", sub:"je nach Creator · Rechte teils extra", url:"https://collabstr.com/top-influencers/user-generated-content/modest-fashion"},
+  {r:"Pick 04 · MIJAM Swim", n:"Content Creator Team", route:"Live-Crew · DE + Mallorca", why:"On-Location-Crew (Leandra Weber, 12+ J.) mit voller Produktion — Styling, HMUA, Models, Location. Sonniger Mallorca-Backdrop ideal für Modest-Bademode; ein Dreh liefert Ad-Video + E-Commerce-Stills.", price:"Angebot", sub:"projektbasiert · Premium On-Location", url:"https://content-creator-team.com/en/content-production-germany-mallorca/"},
+  {r:"Pick 05 · Editorial Hero", n:"GRAND VISIONS", route:"Produktionshaus · Berlin/HH", why:"Echte Fashion-Video-Spezialisten mit On-Site-Crew, Quiet-Luxury-Ästhetik, glaubwürdige Referenz (Michalsky). Bestes Premium-Asset, wenn MIKA einen cinematischen, art-directed Brand-Film auf 30–60s geschnitten will.", price:"Angebot", sub:"Telefon-Quote · Premium-Produktion", url:"https://grandvisions.de/en/videoproduktion-fashion/"},
+  {r:"Pick 06 · KI billig testen", n:"Creatify", route:"DIY-KI-Tool", why:"Beste billige KI-Schicht fürs Hook-Testing: transparente Preise, URL-zu-Video, Deutsch + 74 Sprachen, integrierter Meta-Ad-Launcher, Konkurrenz-Ad-Tracker, Batch-Varianten. Nur fürs Testen, nicht fürs Hero.", price:"39 / 99 $/Mon.", sub:"Starter / Pro · ~4–8 $ pro Video · verifiziert", url:"https://creatify.ai/pricing"},
+  {r:"Pick 07 · KI Premium EU", n:"Admiral Media", route:"KI-Agentur · Barcelona/Berlin", why:"Premium-KI-Option mit bestem Fit für eine deutsche Brand: europäische Agentur, Done-for-you AI-UGC im Maßstab, Premium-Fashion-Kunden (Thomas Sabo, Glambou), transparente Preise, 20+ Sprachen, menschliche QA. Lohnt erst bei ernstem Meta-Spend.", price:"ab 10.000 €", sub:"20 Ads/Batch (~500 €/Ad) bis 29.000 €", url:"https://admiral.media/ai-ugc-agency/"},
+];
+
+const TIPS = [
+  ["Hook in Sekunde 1–2","Mit dem stärksten Visual oder Pattern-Interrupt öffnen — Stoff in Bewegung, ein „modest aber elegant“-Spannungsmoment, eine direkte Frage on-screen. Die meisten Scroll-Stops passieren vor Sekunde 3."],
+  ["Erst für Ton-aus designen","80%+ der Reels/Feed-Views starten stumm: deutsche Untertitel einbrennen (Speekly +19 €), das Visual trägt die Botschaft, Audio ist Bonus."],
+  ["Vertikal 9:16 nativ","Plus 4:5 und 1:1 für Feed exportieren — nie einen beschnittenen Querclip. Wichtige Details &amp; Text in den Safe-Zones, weg von UI-Overlays."],
+  ["Kleidung am echten Körper","Sitz, Länge, Bedeckung, Bewegung zeigen (gehen, drehen, sitzen) — so beurteilt eine Modest-Käuferin Fall &amp; Bedeckung sofort. Genau hier schlägt Live-Action die KI."],
+  ["Viele Hooks gegen denselben Body","3+ Hook-Varianten pro Gewinner-Konzept ordern (Pros &amp; KI-Tools liefern das günstig) und Meta den Gewinner finden lassen, bevor skaliert wird."],
+  ["Auf Quiet-Luxury briefen","Neutrale/erdige Palette, natürliches Licht, langsames editoriales Tempo, kein Hard-Sell. Jeden UGC-Creator explizit briefen — Home-Defaults kippen sonst ins Laute/TikTok-ige."],
+  ["Klares Single-CTA am Ende","On-screen-Text („Jetzt entdecken“ / „Shop the Look“) + Produkt-/Preiskontext; mit Meta-Katalog/Dynamic koppeln, damit Gewinner ins Retargeting &amp; Advantage+ fließen."],
+  ["Dauer-Refresh-Takt","Fashion-Ads ermüden schnell: günstige KI/UGC-Pipeline (Creatify/Speekly) liefert wöchentlich neue Hooks, nur bewährte Gewinner als Premium-Live-Action nachdrehen."],
+];
+
+const PROV = [
+  // --- DACH Live / Agenturen ---
+  {n:"UGCMarkt",cat:"dach",type:"live-action",loc:"München, DE (DACH)",fit:"high",conf:"high",price:"Angebot · 3 Stufen, 12 Mon. Rechte",url:"https://ugcmarkt.de/en",d:"Full-Service-UGC-Agentur: Ideation, Skript, Casting, Dreh, Post. 350+ deutschsprachige Creator, nachgewiesene Fashion-Arbeit (GOREWEAR). Auch reiner Creator-Sourcing-Tarif."},
+  {n:"GRAND VISIONS",cat:"dach",type:"live-action",loc:"Berlin & Hamburg, DE",fit:"high",conf:"med",price:"Angebot (Telefon-Quote)",url:"https://grandvisions.de/en/videoproduktion-fashion/",d:"Foto-/Video-Produktionshaus mit echtem On-Location-Crew und dezidiertem Fashion-Video-Angebot. Editorial, Quiet-Luxury, Referenz Michalsky. Premium-Brand-Film statt nativer Performance-UGC."},
+  {n:"Armonica Film",cat:"dach",type:"live-action",loc:"Berlin, DE (bundesweit)",fit:"high",conf:"med",price:"Angebot · projektbasiert",url:"https://www.armonicafilm.de/fashion-video-production/",d:"Produktionsfirma mit dezidierter Fashion-/Lifestyle-Crew, Dreh in Berlin und ganz Deutschland. Cinematische editoriale Qualität — passt zu Quiet-Luxury, weniger nativer Meta-UGC."},
+  {n:"Content Creator Team",cat:"dach",type:"live-action",loc:"DE & Mallorca",fit:"med",conf:"med",price:"Angebot · projektbasiert",url:"https://content-creator-team.com/en/content-production-germany-mallorca/",d:"Boutique-Crew (Leandra Weber) reist DACH + Mallorca. Konzept, Location, Casting, HMUA, Styling — Foto + Video aus einer Hand. Ideal für MIJAM-Swim-Dreh am Strand."},
+  {n:"LA Click GmbH",cat:"dach",type:"platform",loc:"Zürich, CH",fit:"low",conf:"med",price:"Angebot · UGC + Ad-Management",url:"https://laclick.com/en/ugcs/",d:"Schweizer UGC-Agentur, 2.000+ Creator. End-to-end: Produktion + Meta/TikTok-Kampagnen + KPI-Reporting + 90-Tage-Roadmap. Keine Fashion-Referenzen gezeigt."},
+  {n:"Kreatory",cat:"dach",type:"platform",loc:"DE (EU-weit)",fit:"med",conf:"med",price:"Angebot · Ø ~70 €/Video genannt",url:"https://www.kreatory.com/ugc-sourcing",d:"KI-gestützte UGC-/Influencer-Sourcing-Plattform, 5,4 Mio. Creator-DB. Brief → Matching → 1-Klick-Buchung, eine Rechnung für viele Creator. Volumen-/Performance-orientiert."},
+  {n:"Notnice.io",cat:"dach",type:"platform",loc:"DE / DACH",fit:"med",conf:"low",price:"Pay-per-Collab · kein Abo",url:"https://notnice.io/de",d:"Deutsche UGC-Plattform mit Bezahl-nur-bei-Buchung-Modell. Flexible, commitmentarme Creator-Suche; Creator filmen zuhause, Fashion-Spezialisierung nicht garantiert."},
+
+  // --- International Marktplätze / Plattformen ---
+  {n:"Collabstr",cat:"intl",type:"live-action",loc:"global (HQ Toronto)",fit:"high",conf:"high",price:"~45–460 €/Video",url:"https://collabstr.com/top-influencers/user-generated-content/modest-fashion",d:"Self-Serve-Marktplatz mit eigener Modest-Fashion-Sparte (80.000+ Creator). Feste Paketpreise, keine Verträge — direkt einen Modest-Creator pro Video buchen. Exakter Nischen-Match."},
+  {n:"Influee",cat:"intl",type:"platform",loc:"EU (HQ Slowenien)",fit:"high",conf:"high",price:"229–999 $/Mon. + Creator-Pay (~57 $/Video)",url:"https://influee.co/pricing/ugc-creation",d:"UGC-Marktplatz, 120.000+ Creator, starke EU/DACH-Abdeckung inkl. Deutschland. Volle Rechte, unbegrenzte Revisionen, Meta-ready vertikal. Sehr guter EU-Apparel-Fit."},
+  {n:"Insense",cat:"intl",type:"platform",loc:"EU/US (global)",fit:"high",conf:"high",price:"ab 500 $/Mon. + ~100 $/Video",url:"https://insense.pro/pricing",d:"UGC + Creator-Ads rund um Paid Social. Native Meta-Partnership-Ads (Posten aus Creator-Handles = hohe CTR/Social Proof). Shopify-Integration, automatische Lizenzen. Optional voll gemanagt."},
+  {n:"Billo",cat:"intl",type:"platform",loc:"USA (US-Creator)",fit:"high",conf:"med",price:"~99–120 $/Video (Login-gated)",url:"https://billo.app/",d:"Bekannter UGC-Video-Ad-Marktplatz für E-Commerce. Pro-Video-Modell, große US-Creator-Basis, schnell. Schwächer für deutschsprachige Ads; Rechte teils Aufpreis."},
+  {n:"JoinBrands",cat:"intl",type:"platform",loc:"USA (global)",fit:"med",conf:"med",price:"Creator ~150–400 $ + 8–15% Fee",url:"https://joinbrands.com/",d:"Riesiger Creator-Pool (4 Mio.+), Pay-per-Content statt hohem Abo. Gut, um Creative-Volumen billig zu skalieren; US-zentriert, schwächer für Modest-Nuance."},
+  {n:"Clip (useclip.com)",cat:"intl",type:"platform",loc:"USA",fit:"med",conf:"med",price:"ab 124 $/Video (lizenziert)",url:"https://useclip.com/clip-vs-billo",d:"Billo-Alternative mit transparentem Flat-Preis, volle Lizenz + 1 Revision inklusive. Sauberes, conversion-fokussiertes Mid-Budget; vorwiegend US-Creator."},
+  {n:"Trend (Trend.io)",cat:"intl",type:"live-action",loc:"USA (Nordamerika)",fit:"med",conf:"med",price:"ab 50 $/Video",url:"https://www.trend.io/",d:"Kuratiertes UGC-Netzwerk mit voller Lizenz, niedriger effektiver Pro-Video-Preis. Gut fürs Budget; US-zentriert, nicht Modest-spezialisiert."},
+  {n:"Vidsy",cat:"intl",type:"live-action",loc:"UK/London (global)",fit:"high",conf:"low",price:"Angebot · Premium (4-stellig)",url:"https://www.vidsy.co/",d:"Premium-Creative-Tech-Plattform mit Meta-Partnerschaft. Editoriale, brand-safe Ausgabe — passt besser zu Quiet-Luxury als Massen-UGC. Kein Self-Serve-Budget."},
+
+  // --- International Premium Agenturen ---
+  {n:"Spark UGC",cat:"agency",type:"hybrid",loc:"UK/London (global)",fit:"high",conf:"med",price:"~6.000–12.000 €/Mon. (3 Mon. Min.)",url:"https://www.sparkugc.com/",d:"Premium Done-for-you Creative-Performance-Studio. 1.000+ echte Creator UND KI-Avatare in einem. Strategie, Skript, Dreh, Edit, Iteration; mehrere Hooks pro Creative, ewige Rechte."},
+  {n:"UGC Factory",cat:"agency",type:"live-action",loc:"USA (global)",fit:"med",conf:"low",price:"Angebot · Retainer",url:"https://ugcfactory.io/",d:"Etablierte Done-for-you-UGC-Agentur, echte Creator. 50.000+ Ads, 100 Mio.$+ Sales. Performance-Paket ~24 Ads/Mon., volle Lizenz + Rohdaten. Kundenstamm eher CPG, nicht Fashion."},
+  {n:"Hustler Marketing",cat:"agency",type:"live-action",loc:"Remote (EU/US)",fit:"med",conf:"low",price:"Angebot · Retainer",url:"https://www.hustlermarketing.com/ugc-ads-ad-creatives/",d:"Done-for-you UGC-Agentur: Strategie, Sourcing, Skript, Produktion für Paid Social. Hands-off; Modest-Fashion-Erfahrung vorab klären."},
+
+  // --- KI-Agenturen (Done-for-you) ---
+  {n:"Admiral Media",cat:"ai-agency",type:"ai",loc:"Barcelona/Berlin (EU)",fit:"high",conf:"high",price:"10.000–29.000 €/Batch (20–80 Ads)",url:"https://admiral.media/ai-ugc-agency/",d:"Voll gemanagte AI-UGC-Agentur: Konzept, daten-getriebenes Skript, AI-Avatar-Produktion, Post + menschliche QA. 20–80 Ads/Batch, alle Formate. Premium-Fashion-Kunden (Thomas Sabo, Glambou)."},
+  {n:"HeyOz",cat:"ai-agency",type:"ai",loc:"USA (global)",fit:"med",conf:"high",price:"ab 599 $/Mon. (bis 15.000 $+)",url:"https://heyoz.com/agency/ai-ads",d:"KI-Ad-Agentur auf Sora 2 / Veo 3 / Kling + menschlicher Strategie. Done-for-you Creative + optional Media-Buying. Niedriger Einstieg, kein Lock-in, gratis Ad-Audit. Generalist."},
+  {n:"Airpost",cat:"ai-agency",type:"hybrid",loc:"USA (global)",fit:"med",conf:"med",price:"Angebot (Demo-Call)",url:"https://www.airpost.ai/",d:"Hybrid „managed by experts“: Brand-Kit + Master-Brief → 10–50 Ad-Konzepte/Woche aus deinen Assets + eigenem + KI-Footage. Lädt fertige Ads in Meta. Hohe Velocity, kein Self-Prompting."},
+
+  // --- KI-Tools (DIY self-serve) ---
+  {n:"Creatify",cat:"ai-tool",type:"ai",loc:"USA (SaaS)",fit:"med",conf:"high",price:"0 / 39 / 99 $/Mon.",url:"https://creatify.ai/pricing",d:"URL-zu-Video mit 1.500+ KI-Actorn, 500+ Templates, 75+ Sprachen (inkl. Deutsch), Meta-Ad-Launcher, Konkurrenz-Tracker. Bestes günstiges DIY-Tool für Volumen-Hook-Tests. Verifizierte Preise."},
+  {n:"Arcads",cat:"ai-tool",type:"ai",loc:"Frankreich/USA (SaaS)",fit:"med",conf:"med",price:"~110 / 220 $/Mon. (Login-gated)",url:"https://www.arcads.ai/",d:"Führende AI-UGC-Plattform, 1.000+ KI-Actor, beste Avatar-Realistik. Generieren, übersetzen (DE), untertiteln, remixen — kein Dreh. Preise nur hinter Login (Drittquellen); Trustpilot 2,8/5."},
+  {n:"HeyGen",cat:"ai-tool",type:"tool",loc:"USA (Los Angeles)",fit:"med",conf:"high",price:"0 / 29 / 49 / 149 $/Mon.",url:"https://www.heygen.com/pricing",d:"Bester KI-Avatar/Spokesperson-Generator: Skript-zu-Video, Voice-Cloning, 175+ Sprachen. Ideal für mehrsprachige Founder-/Brand-Voice-Ad — nicht für Produkt-am-Körper-Fashion."},
+  {n:"Pollo AI",cat:"ai-tool",type:"tool",loc:"Hongkong (global)",fit:"med",conf:"med",price:"~15 / 29 / 139 $/Mon.",url:"https://pollo.ai/pricing",d:"Multi-Modell-Video-Generator (Veo 3.1, Kling, Seedance …). Bild-zu-Video macht es stark, um MIKAs Lookbook-Stills in cinematische editoriale B-Roll-Clips zu verwandeln — echter Stoff bleibt im Bild."},
+  {n:"AdMake AI",cat:"ai-tool",type:"tool",loc:"global (SaaS)",fit:"low",conf:"high",price:"39 / 79 / 139 $/Mon.",url:"https://admakeai.com/pricing",d:"Self-Serve KI-Ad-Generator (Image + AI-UGC) + Ad-Research (FB-Ads-Library, Swipe-Files). Sehr billig (Cents/Ad), 10 Gratis-Credits. DIY, kein Done-for-you; braucht starke Input-Assets."},
+  {n:"AdCreative.ai",cat:"ai-tool",type:"tool",loc:"Frankreich/USA",fit:"med",conf:"med",price:"39 / 249 $/Mon.",url:"https://www.adcreative.ai/",d:"KI-Ad-Generator, primär Static/Banner, mit Video- und Produkt-Shoot-Modul. Creative-Scoring, Brand-Assets, Ad-Plattform-Integration. Video ist Sekundär-Feature."},
+  {n:"MakeUGC",cat:"ai-tool",type:"ai",loc:"global (SaaS)",fit:"low",conf:"low",price:"ab ~1 $ (erstes Video) · dann Abo",url:"https://makeugc.ai/",d:"KI-UGC in ~2 Min: Skript, AI-Actor wählen, 1.000+ Avatare. Extrem billiger Einstieg. Gut für Hook-/Konzept-Tests; KI-Rendering schwach bei Stoff/Sitz."},
+  {n:"Zeely",cat:"ai-tool",type:"ai",loc:"EU (SaaS)",fit:"low",conf:"low",price:"App-Abo (nicht transparent)",url:"https://zeely.ai/facebook-ad-creator/",d:"KI-FB/IG-Ad-Creator aus Produkt-Inputs, 150+ Templates, faceless/AI-Presenter. ROAS-orientiert, low-commitment. Preise nicht publiziert; templated Look."},
+  {n:"Invideo AI",cat:"ai-tool",type:"ai",loc:"global (SaaS)",fit:"low",conf:"low",price:"Gratis-Tier · Paid ~20–48 $/Mon.",url:"https://invideo.io/make/ad-maker/",d:"Gratis KI-Ad-Maker, Text/URL-zu-Video mit Avataren. Niedrigschwelliger Einstieg für viele grobe Varianten; generisch, nicht Fashion-spezialisiert."},
+
+  // --- Fiverr / Budget ---
+  {n:"Adzora Agency (Fiverr)",cat:"fiverr",type:"live-action",loc:"Pakistan (Produkt-Versand)",fit:"high",conf:"high",price:"80 / 110 / 150 $ (30/45/60s)",url:"https://www.fiverr.com/adzoraagency/create-ugc-ads-for-meta-tiktok-and-instagram",d:"Fiverr-Level-2-Gig mit explizitem Fashion+Beauty-Tag. Echte Creator filmen UGC-Ads, 1080p, Skript + Edit + Captions, 3 Mon. Rechte. Billigste echte Live-Action-Option mit Fashion-Nische."},
+  {n:"German UGC Creators (Fiverr)",cat:"fiverr",type:"live-action",loc:"DE / remote",fit:"med",conf:"low",price:"~40–200 €/Video",url:"https://www.fiverr.com/gigs/german-ugc-creator",d:"Einzelne deutschsprachige UGC-Freelancer (simunic, spokespersonde/Mina, sabina_ugc_). Unboxing, Demo, Tutorial; teils Full-Service, 3–4 Tage. Echter Budget-Einstieg — Reels vorab prüfen."},
+  {n:"Josh Campbell (Fiverr Pro)",cat:"fiverr",type:"live-action",loc:"Singapur (Brite)",fit:"med",conf:"high",price:"250 / 850 / 1.250 $",url:"https://www.fiverr.com/joshcampbell_/create-you-a-social-media-short-ad-creative",d:"Vetted Pro + Top Rated. Studio + Profi-Kamera, Full-Service Skript→Post, 3 Hook-Varianten (Top-Tier), 12 Mon. Rechte. Premium-Ende — polierter Quiet-Luxury-DR-Ad."},
+  {n:"Allison (alliemadison12)",cat:"fiverr",type:"live-action",loc:"USA",fit:"med",conf:"high",price:"ab 150 $",url:"https://www.fiverr.com/alliemadison12/create-a-natural-selfie-style-video",d:"Vetted Pro, echte US-Creatorin, 625 Bewertungen (4,9). Natürliche Selfie-Style-UGC-Ad — gut für relatable Try-on/Talking-to-Camera-Apparel-Content. Bietet Beratung vorab."},
+  {n:"Mandi Mada (mandi_mada)",cat:"fiverr",type:"live-action",loc:"Vetted Pro",fit:"med",conf:"high",price:"ab 100 $",url:"https://www.fiverr.com/mandi_mada/create-captivating-ugc-content-to-boost-presence-and-sales",d:"Vetted Pro, Creatorin, 509 Bewertungen (5,0). Für IG Reels/Facebook-Ads; solide Mid-Budget-Frau-Option für Apparel-Try-on. Beratung inklusive."},
+  {n:"Harmonie P (harmonieugc)",cat:"fiverr",type:"live-action",loc:"Frankreich",fit:"med",conf:"high",price:"ab 70 $",url:"https://www.fiverr.com/harmonieugc/do-an-expert-ugc-ads-in-french-11ba",d:"Top Rated, französische Creatorin, 324 Bewertungen (5,0). Europäisch — besserer EU/Quiet-Luxury-Kulturfit als US-Seller; Französisch fürs EU-Targeting."},
+  {n:"Ashlie H (ashliehvideos)",cat:"fiverr",type:"live-action",loc:"USA",fit:"med",conf:"high",price:"ab 45 $",url:"https://www.fiverr.com/ashliehvideos/record-a-natural-spokesperson-video-female-woman-american-english-actress",d:"Top Rated, US-Schauspielerin, 367 Bewertungen (5,0). Polierte Spokesperson/UGC-Ad, günstiger Einstieg. Eher Spokesperson als On-Body-Modeling."},
+  {n:"Fiverr AI-UGC Freelancer",cat:"fiverr",type:"ai",loc:"global (UK/EU)",fit:"low",conf:"high",price:"~10–160 $/Video",url:"https://www.fiverr.com/categories/video-animation/ugc-videos/ai-ugc",d:"Freelancer liefern fertige AI-UGC-Ads done-for-you (HeyGen, Arcads, Veo 3 …). Billigste Done-for-you-Route, 1–4 Tage, mehrsprachig (DE). Qualität schwankt — Portfolios prüfen."},
+
+  // --- Freelancer-Plattformen ---
+  {n:"Malt",cat:"freelance",type:"platform",loc:"EU / DACH",fit:"high",conf:"high",price:"~300–700 €/Tag (Creator)",url:"https://www.malt.com/",d:"Führender europäischer/DACH-Freelance-Marktplatz (1 Mio.+). Deutschsprachige On-Site-Filmer erreichbar, gemanagte Verträge/Rechnung/USt — gut für eine deutsche Brand. Höherwertige, geprüfte Profis."},
+  {n:"Upwork",cat:"freelance",type:"platform",loc:"global (DACH-Basis)",fit:"high",conf:"high",price:"~50–500 $/Video (oder Stunde)",url:"https://www.upwork.com/hire/video-advertising-freelancers/",d:"Größter Freelance-Marktplatz. Job posten oder Talent-Kategorien browsen — Live-Action-Filmer UND Editoren. Escrow + Reviews/JSS; deutschsprachige Creator für DACH-authentische Ads filterbar."},
+  {n:"Contra",cat:"freelance",type:"platform",loc:"global (US, remote)",fit:"med",conf:"med",price:"~50–500 $/Deliverable · 0% Fee",url:"https://contra.com/",d:"Provisionsfreies Creative-Netzwerk (Creator behält 100%). Gut für einen wiederkehrenden Editor, der Roh-Footage in editoriale 30–60s-Ads schneidet. Kleinere DACH-Präsenz."},
+  {n:"Twine",cat:"freelance",type:"platform",loc:"global (UK, remote)",fit:"med",conf:"med",price:"~50–500 $/Projekt · keine Provision",url:"https://www.twine.net/",d:"Marktplatz mit dezidierten UGC-/Video-Ad-/Acting-Kategorien. Brief posten, Pitches direkt, Creator behält 100%. Guter Mittelweg zwischen Gig-Sites und Premium-Tagessätzen."},
+];
+
+const CATS = [
+  {k:"all", l:"Alle"},
+  {k:"dach", l:"DACH · Live & Agentur"},
+  {k:"intl", l:"International · Marktplätze"},
+  {k:"agency", l:"Premium-Agenturen"},
+  {k:"ai-agency", l:"KI-Agenturen (managed)"},
+  {k:"ai-tool", l:"KI-Tools (DIY)"},
+  {k:"fiverr", l:"Fiverr · Budget"},
+  {k:"freelance", l:"Freelancer-Plattformen"},
+];
+
+const TYPE_LABEL = {"live-action":"Live-Action","ai":"KI","platform":"Plattform","hybrid":"Hybrid","tool":"KI-Tool"};
+const FIT_LABEL = {high:"Fit hoch",med:"Fit mittel",low:"Fit niedrig"};
+const FIT_CLASS = {high:"fit-high",med:"fit-medium",low:"fit-low"};
+
+// render picks
+document.getElementById('picks').innerHTML = PICKS.map(p=>`
+  <div class="pick">
+    <div class="rank">${p.r}</div>
+    <h3>${p.n}</h3>
+    <div class="route">${p.route}</div>
+    <div class="why">${p.why}</div>
+    <div class="price">${p.price}<small>${p.sub}</small></div>
+    <a class="go" href="${p.url}" target="_blank" rel="noopener">Anbieter ansehen →</a>
+  </div>`).join('');
+
+// render tips
+document.getElementById('tips').innerHTML = TIPS.map((t,i)=>`
+  <div class="tip"><span class="n">${String(i+1).padStart(2,'0')}</span>
+  <b>${t[0]}</b><p>${t[1]}</p></div>`).join('');
+
+// render filters
+const fbar = document.getElementById('filters');
+fbar.innerHTML = CATS.map((c,i)=>`<button data-k="${c.k}" class="${i===0?'active':''}">${c.l}</button>`).join('');
+
+function fitBadge(f){return `<span class="b ${FIT_CLASS[f]}">${FIT_LABEL[f]}</span>`;}
+function typeBadge(t){return `<span class="b ${t}">${TYPE_LABEL[t]}</span>`;}
+function confBadge(c,price){
+  if(/verifiziert/i.test(price)) return `<span class="b verified">Verifiziert</span>`;
+  if(/gated/i.test(price)) return `<span class="b gated">Login-gated</span>`;
+  return '';
+}
+
+function render(k){
+  const list = k==='all' ? PROV : PROV.filter(p=>p.cat===k);
+  document.getElementById('count').textContent = `${list.length} Anbieter`;
+  document.getElementById('grid').innerHTML = list.map(p=>`
+    <div class="card">
+      <div class="top"><div><h3>${p.n}</h3><div class="loc">${p.loc}</div></div></div>
+      <div class="badges">${typeBadge(p.type)}${fitBadge(p.fit)}${confBadge(p.conf,p.price)}</div>
+      <div class="desc">${p.d}</div>
+      <div class="price">${p.price}</div>
+      <a class="go" href="${p.url}" target="_blank" rel="noopener">Öffnen →</a>
+    </div>`).join('');
+}
+render('all');
+
+fbar.addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  [...fbar.children].forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  render(b.dataset.k);
+});
+</script>
+</body>
+</html>
